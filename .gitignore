@@ -1,0 +1,12 @@
+# 虛擬環境
+venv/
+
+# 容器相關
+__pycache__/
+*.pyc
+
+# Python 依賴
+.DS_Store
+
+# 作業系統相關
+.vscode/
